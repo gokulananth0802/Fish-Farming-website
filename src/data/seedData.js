@@ -24,9 +24,9 @@ export const products = [
     unitsSold: 342,
     origin: 'Bay of Bengal',
     images: [
-      { url: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800', angleLabel: 'Main' },
-      { url: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800', angleLabel: 'Fillet' },
-      { url: 'https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=800', angleLabel: 'Cleaned' },
+      { url: '/seer-fish.jpg', angleLabel: 'Main' },
+      { url: '/seer-fish.jpg', angleLabel: 'Fillet' },
+      { url: '/seer-fish.jpg', angleLabel: 'Cleaned' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 312 },
@@ -56,8 +56,8 @@ export const products = [
     unitsSold: 287,
     origin: 'Coastal Andhra',
     images: [
-      { url: 'https://images.unsplash.com/photo-1565680018093-ebb6e57e4e36?w=800', angleLabel: 'Main' },
-      { url: 'https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=800', angleLabel: 'Cleaned' },
+      { url: '/tiger-prawns.png', angleLabel: 'Main' },
+      { url: '/tiger-prawns.png', angleLabel: 'Cleaned' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 175 },
@@ -86,8 +86,8 @@ export const products = [
     unitsSold: 195,
     origin: 'North Atlantic',
     images: [
-      { url: 'https://images.unsplash.com/photo-1574781330855-d0db8cc6a79c?w=800', angleLabel: 'Main' },
-      { url: 'https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=800', angleLabel: 'Fillet' },
+      { url: 'https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?w=800', angleLabel: 'Main' },
+      { url: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800', angleLabel: 'Fillet' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 462 },
@@ -116,7 +116,7 @@ export const products = [
     unitsSold: 512,
     origin: 'Kerala Backwaters',
     images: [
-      { url: 'https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=800', angleLabel: 'Main' },
+      { url: 'https://images.unsplash.com/photo-1524704654690-b56c05c78a00?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 213 },
@@ -145,7 +145,7 @@ export const products = [
     unitsSold: 248,
     origin: 'Arabian Sea',
     images: [
-      { url: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=800', angleLabel: 'Main' },
+      { url: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 275 },
@@ -174,7 +174,7 @@ export const products = [
     unitsSold: 134,
     origin: 'Indian Ocean',
     images: [
-      { url: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800', angleLabel: 'Main' },
+      // { url: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 97 },
@@ -203,7 +203,7 @@ export const products = [
     unitsSold: 890,
     origin: 'River Farms',
     images: [
-      { url: 'https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=800', angleLabel: 'Main' },
+      { url: '/catla-fish.jpg', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 500, price: 160 },
@@ -232,7 +232,7 @@ export const products = [
     unitsSold: 156,
     origin: 'Tamil Nadu Coast',
     images: [
-      { url: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800', angleLabel: 'Main' },
+      // { url: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 100, price: 55 },
@@ -257,7 +257,7 @@ export const products = [
     unitsSold: 678,
     origin: 'Kerala Coast',
     images: [
-      { url: 'https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=800', angleLabel: 'Main' },
+      { url: 'https://images.unsplash.com/photo-1510130387422-82bed34b37e9?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 55 },
@@ -285,7 +285,7 @@ export const products = [
     unitsSold: 198,
     origin: 'Coastal Tamil Nadu',
     images: [
-      { url: 'https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=800', angleLabel: 'Main' },
+      // { url: 'https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 250, price: 125 },
@@ -314,7 +314,7 @@ export const products = [
     unitsSold: 167,
     origin: 'Bay of Bengal',
     images: [
-      { url: 'https://images.unsplash.com/photo-1553659971-f01207815844?w=800', angleLabel: 'Main' },
+      // { url: 'https://images.unsplash.com/photo-1550547660-d9450f859349?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 500, price: 375 },
@@ -342,7 +342,7 @@ export const products = [
     unitsSold: 67,
     origin: 'North Atlantic',
     images: [
-      { url: 'https://images.unsplash.com/photo-1574781330855-d0db8cc6a79c?w=800', angleLabel: 'Main' },
+      { url: 'https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=800', angleLabel: 'Main' },
     ],
     weights: [
       { id: 'w1', weightGrams: 500, price: 1750 },

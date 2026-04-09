@@ -272,7 +272,7 @@ export default function HomePage() {
       <HeroBanner />
 
       {/* Delivery Checker + Store Status overlay */}
-      <div className="page-container -mt-8 relative z-10 mb-4">
+      <div className="page-container mt-0 md:-mt-8 relative z-10 mb-4">
         <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
           <form
             onSubmit={(e) => {

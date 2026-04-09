@@ -63,9 +63,9 @@ function ProductCard({ product }) {
           ))}
         </div>
 
-        {/* Cleaning Selector */}
+        {/* Cleaning Selector - hidden on mobile */}
         {product.cleaningOptions.length > 0 && (
-          <div className="relative mt-3">
+          <div className="relative mt-3 hidden md:block">
             <select
               value={selectedCleaning}
               onChange={(e) => setSelectedCleaning(Number(e.target.value))}
@@ -81,9 +81,9 @@ function ProductCard({ product }) {
           </div>
         )}
 
-        {/* Tags */}
+        {/* Tags - hidden on mobile */}
         {product.tags.length > 0 && (
-          <div className="flex flex-wrap gap-1.5 mt-3">
+          <div className="hidden md:flex flex-wrap gap-1.5 mt-3">
             {product.tags.slice(0, 2).map((tag, i) => (
               <span key={i} className={`text-[0.65rem] font-semibold px-2.5 py-1 rounded-lg border ${freshnessColors[product.freshnessType] || 'bg-cyan-400/10 text-cyan-400 border-cyan-400/20'}`}>
                 {i === 0 ? (freshnessLabels[product.freshnessType] || tag) : tag}
@@ -92,19 +92,20 @@ function ProductCard({ product }) {
           </div>
         )}
 
-        {/* Wholesale note */}
+        {/* Wholesale note - hidden on mobile */}
         {product.hasWholesalePricing && (
-          <p className="text-white/30 text-[0.7rem] mt-2 italic">Bulk pricing: 5kg+ at discounted rate</p>
+          <p className="hidden md:block text-white/30 text-[0.7rem] mt-2 italic">Bulk pricing: 5kg+ at discounted rate</p>
         )}
 
         {/* Add to Cart */}
         <button
           onClick={() => addToCart(product, weight, cleaning)}
           disabled={product.stockStatus === 'out-of-stock'}
-          className="btn-cyan w-full mt-auto !mt-4 !py-2.5 !text-sm disabled:opacity-40 disabled:cursor-not-allowed"
+          className="btn-cyan w-full mt-auto !mt-3 md:!mt-4 !py-2 md:!py-2.5 !text-xs md:!text-sm disabled:opacity-40 disabled:cursor-not-allowed"
         >
-          <ShoppingCart size={16} />
-          Add to Cart
+          <ShoppingCart size={14} className="md:w-4 md:h-4" />
+          <span className="hidden md:inline">Add to Cart</span>
+          <span className="md:hidden">Add</span>
         </button>
       </div>
     </div>
