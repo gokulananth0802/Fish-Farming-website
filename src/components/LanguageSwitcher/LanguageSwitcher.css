@@ -1,0 +1,328 @@
+/* ================================================
+   LanguageSwitcher — Premium Dropdown Styles
+   ================================================ */
+
+/* ─── Trigger Button ─── */
+.lang-switcher {
+  position: relative;
+  z-index: 1000;
+}
+
+.lang-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1.5px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #e0e7ff;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.lang-trigger:hover,
+.lang-trigger.active {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(99, 102, 241, 0.5);
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.15);
+}
+
+.lang-trigger.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.lang-globe-icon {
+  font-size: 1.1rem;
+}
+
+.lang-current {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lang-native {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.lang-code {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.lang-chevron {
+  font-size: 0.75rem;
+  transition: transform 0.3s ease;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.lang-chevron.open {
+  transform: rotate(180deg);
+}
+
+.lang-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #818cf8;
+  border-radius: 50%;
+  animation: lang-spin 0.6s linear infinite;
+}
+
+@keyframes lang-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ─── Dropdown Panel ─── */
+.lang-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 340px;
+  max-height: 420px;
+  background: rgba(15, 15, 30, 0.96);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 16px;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.5),
+    0 0 40px rgba(99, 102, 241, 0.1);
+  overflow: hidden;
+  animation: langDropIn 0.25s ease-out;
+}
+
+@keyframes langDropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ─── Search ─── */
+.lang-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.lang-search-icon {
+  font-size: 0.9rem;
+  opacity: 0.5;
+}
+
+.lang-search-input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  color: #e0e7ff;
+  font-size: 0.875rem;
+  font-family: inherit;
+}
+
+.lang-search-input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.lang-search-clear {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  font-size: 0.8rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  transition: color 0.2s;
+}
+
+.lang-search-clear:hover {
+  color: #f87171;
+}
+
+/* ─── Language List ─── */
+.lang-list {
+  overflow-y: auto;
+  max-height: 340px;
+  padding: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(99, 102, 241, 0.3) transparent;
+}
+
+.lang-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.lang-list::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.3);
+  border-radius: 10px;
+}
+
+.lang-no-results {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.35);
+  padding: 24px 16px;
+  font-size: 0.875rem;
+}
+
+/* ─── Individual Option ─── */
+.lang-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #c7d2fe;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  text-align: left;
+}
+
+.lang-option:hover {
+  background: rgba(99, 102, 241, 0.12);
+  color: #e0e7ff;
+}
+
+.lang-option.selected {
+  background: rgba(99, 102, 241, 0.18);
+  color: #a5b4fc;
+  font-weight: 600;
+}
+
+.lang-option-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lang-option-native {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.lang-option-name {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.lang-option-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-option-script {
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: capitalize;
+}
+
+.lang-check {
+  color: #34d399;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* ─── Inline Variant (Compact / Mobile) ─── */
+.lang-switcher-inline {
+  position: relative;
+}
+
+.lang-inline-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #c7d2fe;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lang-inline-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.lang-inline-dropdown {
+  margin-top: 6px;
+  width: 100%;
+  max-height: 320px;
+  overflow-y: auto;
+  background: rgba(15, 15, 30, 0.96);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 12px;
+  padding: 4px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  animation: langDropIn 0.2s ease-out;
+  z-index: 9999;
+}
+
+.lang-inline-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #c7d2fe;
+  cursor: pointer;
+  font-size: 0.825rem;
+  font-family: inherit;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.lang-inline-option:hover {
+  background: rgba(99, 102, 241, 0.12);
+}
+
+.lang-inline-option.active {
+  background: rgba(99, 102, 241, 0.18);
+  color: #a5b4fc;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 640px) {
+  .lang-dropdown {
+    width: 300px;
+    right: -20px;
+  }
+
+  .lang-code {
+    display: none;
+  }
+
+  .lang-option-script {
+    display: none;
+  }
+}

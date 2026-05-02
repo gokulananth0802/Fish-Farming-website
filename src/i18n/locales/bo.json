@@ -1,0 +1,1260 @@
+{
+  "nav": {
+    "home": "गृहपृष्ठ",
+    "shop": "दोकान",
+    "about": "आंनि बारे",
+    "contact": "संपर्क",
+    "account": "आंनि एकाउन्ट",
+    "cart": "कार्ट",
+    "logout": "लग आउट",
+    "dashboard": "Dashboard",
+    "templates": "Templates",
+    "bulkOrders": "Bulk Orders",
+    "blog": "Blog",
+    "searchPlaceholder": "Search products...",
+    "fish": "🐟 Fish",
+    "poultryMeat": "🍗 Poultry & Meat",
+    "vegetables": "🥬 Vegetables",
+    "fruits": "🍎 Fruits"
+  },
+  "hero": {
+    "tagline": "गोदान — आंनि दिलिफं ते सिदा नोंनि थालियाव",
+    "cta": "दानो अर्डार हो",
+    "browse": "उत्पाद नाय",
+    "badge": "SSRJ Farms · Farm-Fresh Daily Delivery",
+    "titleFresh": "Farm-Fresh",
+    "titleFish": "Pond Fish",
+    "titlePoultry": "Poultry",
+    "titleMore": "& More.",
+    "subtitle": "Freshly harvested from our own ponds and farms — pond-grown fish, farm-raised chicken, hand-picked vegetables & fruits. Direct from our farm to your plate."
+  },
+  "categories": {
+    "fish": "ना",
+    "poultry": "दाव आरो मोसो",
+    "vegetables": "लावसालि",
+    "fruits": "बिबार",
+    "all": "गासै उत्पाद"
+  },
+  "product": {
+    "addToCart": "कार्टयाव लानानै दोन",
+    "outOfStock": "स्टकयाव गैया",
+    "bulkAvailable": "थोकयाव मोन्नाय",
+    "freshToday": "दिनै गोदान",
+    "seasonal": "समनि",
+    "preOrder": "आगोल्नि अर्डार",
+    "selectWeight": "दाउ बासिख",
+    "cleaningOption": "गोसोनाय जायगा",
+    "whole": "गासै",
+    "curryCut": "जोंनाय कट",
+    "boneless": "गोजों फारा",
+    "fillet": "फिलेट",
+    "bulkPricing": "थोक मोल",
+    "bulk": "BULK",
+    "notFound": "Product Not Found",
+    "backToShop": "Back to Shop",
+    "farmFresh": "Farm-Fresh",
+    "origin": "Origin",
+    "weight": "Weight",
+    "weightOptions": "{{count}} options",
+    "freshness": "Freshness",
+    "prep": "Prep",
+    "prepStyles": "{{count}} styles",
+    "nutritionalProfile": "Nutritional Profile",
+    "perServing": "/ 100g serving",
+    "protein": "Protein",
+    "fats": "Fats",
+    "calories": "Calories",
+    "saveUpTo": "Save up to {{percent}}%",
+    "quantity": "Quantity",
+    "pricePerKg": "Price per kg",
+    "discount": "Discount",
+    "bestPrice": "Best Price",
+    "retailBasePrice": "* Retail base price: ₹{{price}}/kg",
+    "selectBulkQuantity": "Select Bulk Quantity",
+    "customKg": "Custom kg...",
+    "minKg": "Min: 5 kg",
+    "unitPrice": "Unit price:",
+    "off": "off",
+    "total": "total",
+    "selectWeightPortion": "Select Weight Portion",
+    "cleaningAndCut": "Cleaning & Cut",
+    "free": "Free",
+    "totalEstimated": "Total Estimated",
+    "buy": "Buy →",
+    "requestCustomQuantity": "Request Custom Quantity (200kg+)",
+    "requestCustomTitle": "Request Custom Quantity",
+    "requestCustomDesc": "For orders beyond standard bulk tiers. Our team will contact you within 4 hours.",
+    "yourName": "Your Name *",
+    "phoneNumber": "Phone Number *",
+    "requiredQuantity": "Required Quantity (kg) *",
+    "deliveryDate": "Delivery Date",
+    "submitRequest": "Submit Request",
+    "requestSubmitted": "Request Submitted!",
+    "wellCallYou": "We'll call you shortly.",
+    "recipeIdea": "Recipe Idea",
+    "homeStyleCurry": "{{name}} Home-Style Curry",
+    "frequentlyBought": "Frequently Bought Together",
+    "customerReviews": "Customer Reviews",
+    "reviews": "reviews",
+    "grandTotal": "Grand Total",
+    "bulkStockAvailable": "Available for bulk supply",
+    "bulkStockLimited": "Limited bulk stock — pre-order recommended",
+    "bulkNotAvailable": "Not available for bulk",
+    "bulkAdvanceNotice": "Bulk orders above 25kg require 12 hours advance notice for cleaning and packing",
+    "deliveredByToday": "Delivered by 8 PM today",
+    "deliveredTomorrow": "Delivered Tomorrow by 10 AM"
+  },
+  "cart": {
+    "title": "नोंनि कार्ट",
+    "empty": "नोंनि कार्ट खालि",
+    "subtotal": "सब टोटाल",
+    "delivery": "डेलिभरि चार्ज",
+    "discount": "छुट",
+    "gst": "जि एस टि",
+    "total": "गासै",
+    "checkout": "चेकआउट हो",
+    "continueShopping": "बाजार जारि दो",
+    "promoCode": "प्रोमो कोड होयो",
+    "apply": "लानानै दोन",
+    "remove": "बोखार",
+    "emptyExplore": "Explore our marketplace and add some fresh products!",
+    "browseProducts": "Browse Products",
+    "grandTotal": "Grand Total",
+    "couponCode": "Coupon code",
+    "items": "{{count}} items",
+    "orderSummary": "Order Summary",
+    "totalWeight": "Total Weight",
+    "freeDelivery": "Free delivery!",
+    "freeDeliveryBulk": "Free delivery on bulk orders ≥ 25kg",
+    "estimatedWeight": "Estimated total weight: {{weight}} kg",
+    "bulkDetails": "Bulk Order Details",
+    "deliveryDate": "Delivery Date",
+    "minAdvance": "Min. 1 day advance for bulk orders",
+    "timeSlot": "Time Slot",
+    "morning": "Morning (6 AM – 9 AM)",
+    "afternoon": "Afternoon (12 PM – 3 PM)",
+    "evening": "Evening (5 PM – 8 PM)",
+    "eventName": "Event / Function Name",
+    "eventPlaceholder": "e.g. Wedding Reception, Weekly Hotel Stock",
+    "peopleServed": "People Being Served",
+    "peoplePlaceholder": "e.g. 150",
+    "perPerson": "~{{grams}}g per person",
+    "bulkNotes": "Bulk Order Notes",
+    "bulkNotesPlaceholder": "Special instructions for cleaning, packing, delivery timing...",
+    "templatePlaceholder": "Template name (e.g. Weekly Hotel Stock)",
+    "saveTemplate": "Save Template",
+    "saved": "Saved!",
+    "free": "Free"
+  },
+  "checkout": {
+    "title": "चेकआउट",
+    "delivery": "न्हा डेलिभरि",
+    "pickup": "दोकान पिकअप",
+    "name": "गासै मुं",
+    "phone": "फन नम्बर",
+    "address": "डेलिभरि ठिकाना",
+    "landmark": "लैंडमार्क",
+    "pincode": "पिनकोड",
+    "timeSlot": "मोनसे डेलिभरि सम",
+    "notes": "गोनां जाहोन",
+    "placeOrder": "अर्डार हो",
+    "paymentMethod": "गला होनाय राहा",
+    "upi": "UPI",
+    "card": "कार्ड",
+    "cod": "कास अन डेलिभरि",
+    "payAtStore": "दोकानयाव गला हो",
+    "deliveryMethod": "Delivery Method",
+    "deliveryAddress": "Delivery Address",
+    "pickupLocation": "Pickup Location",
+    "showOrderId": "Show your Order ID at the counter",
+    "addressLine1": "Address Line 1",
+    "addressLine2": "Address Line 2",
+    "city": "City",
+    "deliveryTimeSlot": "Delivery Time Slot",
+    "fullyBooked": "Fully Booked",
+    "orderNotes": "Order Notes",
+    "notesPlaceholder": "e.g., Please clean without head, curry-cut preferred",
+    "netBanking": "Net Banking",
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "deliveryCharge": "Delivery",
+    "gst": "GST",
+    "total": "Total",
+    "free": "Free",
+    "orderConfirmed": "Order Confirmed!",
+    "orderPlaced": "Your order {{orderId}} has been placed.",
+    "whatsappConfirmation": "You'll receive a WhatsApp confirmation shortly.",
+    "nothingToCheckout": "Nothing to checkout",
+    "browseProducts": "Browse Products",
+    "trackOrder": "Track Order",
+    "continueShopping": "Continue Shopping"
+  },
+  "tracking": {
+    "title": "नोंनि अर्डार ट्र्याक हो",
+    "step1": "अर्डार होबाय",
+    "step1Desc": "आन नोंनि अर्डार मोनबाय.",
+    "step2": "अर्डार पक्का",
+    "step2Desc": "दोकानआ नोंनि अर्डार पक्का खालाम.",
+    "step3": "प्याक जाबाय",
+    "step3Desc": "नोंनि बिथां मोजां ना गोसोनानै प्याक जाबाय.",
+    "step4": "डेलिभरि लागि थांनाय",
+    "step4Desc": "नोंनि अर्डार लामायाव दं.",
+    "step5": "डेलिभर जाबाय",
+    "step5Desc": "नोंनि अर्डार डेलिभर जाबाय. जोंनायनि सुख मोन!",
+    "callStore": "दोकानयाव कल हो",
+    "whatsappStore": "WhatsApp दोकान",
+    "cancelOrder": "अर्डार खैफुन",
+    "eta": "{{minutes}} मिनिटयाव फैगौ",
+    "arriving": "सांगां फैनाय जानो! दानो फैनाय!",
+    "delivered": "नोंनि अर्डार डेलिभर जाबाय!",
+    "orderId": "अर्डार ID",
+    "estimatedTime": "हिसाबनि डेलिभरि सम",
+    "trackOrder": "Track Order",
+    "notFound": "Order Not Found",
+    "notFoundDesc": "This order may not exist or may have been removed.",
+    "viewMyOrders": "View My Orders",
+    "orderPlacedSuccess": "Your order #{{id}} has been placed successfully!",
+    "myOrders": "My Orders",
+    "inProgress": "In Progress",
+    "inProgressUpper": "IN PROGRESS",
+    "stepPlaced": "Order Placed",
+    "stepPlacedDesc": "We have received your order successfully.",
+    "stepConfirmed": "Order Confirmed by Store",
+    "stepConfirmedDesc": "The store has confirmed your order and it is being prepared.",
+    "stepPacking": "Being Packed / Cleaned",
+    "stepPackingDesc": "Your items are being cleaned, cut and packed with care.",
+    "stepOutForDelivery": "Out for Delivery",
+    "stepOutForDeliveryDesc": "Your order is on the way to your address.",
+    "stepDelivered": "Delivered",
+    "stepDeliveredDesc": "Your order has been delivered. Enjoy your meal!",
+    "deliveryPartner": "Delivery Partner",
+    "trackOnMap": "Track on Live Map",
+    "trackOnMapDesc": "See your delivery partner's real-time location",
+    "readyForPickup": "Ready for Pickup",
+    "estimatedDelivery": "Estimated Delivery",
+    "expectedBy": "Expected by",
+    "needHelp": "Need Help?",
+    "cancelNotAvailable": "Cancellation not available once packing has started",
+    "orderCancelled": "Order Cancelled",
+    "orderCancelledDesc": "Your order {{id}} has been cancelled.",
+    "refundInfo": "Refund will be processed within 3–5 business days to your original payment method.",
+    "shopAgain": "Shop Again",
+    "cancelThisOrder": "Cancel This Order?",
+    "cancelConfirmDesc": "Are you sure you want to cancel order #{{id}}? This action cannot be undone.",
+    "noKeepIt": "No, Keep It",
+    "yesCancel": "Yes, Cancel",
+    "orderSummary": "Order Summary",
+    "placedOn": "Placed On",
+    "payment": "Payment",
+    "pickup": "Pickup",
+    "delivery": "Delivery",
+    "storePickup": "Store Pickup",
+    "homeDelivery": "Home Delivery",
+    "items": "Items",
+    "itemDetailsShortly": "Item details available shortly",
+    "totalPaid": "Total Paid",
+    "cashOnDelivery": "Payment: Cash on Delivery"
+  },
+  "map": {
+    "yourLocation": "नोंनि डेलिभरि ठिकाना",
+    "ourStore": "आंनि दोकान",
+    "onTheWay": "{{name}} लामायाव दं",
+    "recentre": "म्याप री-सेंटार",
+    "enableLocation": "मोजां ट्र्याकिंनि थाखाय लोकेसन अन हो",
+    "distanceAway": "{{distance}} कि.मी. गोजां",
+    "callPartner": "कल हो",
+    "whatsappPartner": "WhatsApp"
+  },
+  "auth": {
+    "login": "लगइन",
+    "register": "रेजिस्ट्रेसन",
+    "phone": "फन नम्बर",
+    "email": "ईमेल ठिकाना",
+    "otp": "OTP होयो",
+    "sendOtp": "OTP थिख",
+    "verifyOtp": "OTP नायबिजिरनाय",
+    "registerBusiness": "बिजिनेस था रेजिस्टार",
+    "logout": "लग आउट",
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create Account",
+    "phoneLogin": "Phone Login",
+    "businessRegistration": "Business Registration",
+    "signInSubtitle": "Sign in to your SSRJ Farms account",
+    "registerSubtitle": "Join the farm-fresh experience",
+    "phoneSubtitle": "Quick login with your phone number",
+    "businessSubtitle": "Register your business for bulk pricing & dedicated support",
+    "emailTab": "Email",
+    "phoneTab": "Phone",
+    "registerTab": "Register",
+    "businessTab": "🏢 Business",
+    "emailPlaceholder": "Email address",
+    "passwordPlaceholder": "Password",
+    "signIn": "Sign In",
+    "phonePlaceholder": "+91 98765 43210",
+    "otpPlaceholder": "Enter 6-digit OTP",
+    "demoOtp": "Demo: Enter any 6 digits",
+    "fullName": "Full Name",
+    "createAccountBtn": "Create Account",
+    "businessName": "Business Name",
+    "contactPerson": "Contact Person Name",
+    "gstNumber": "GST Number (optional)",
+    "businessAddress": "Business Address",
+    "monthlyVolume": "Expected Monthly Volume (kg)",
+    "productsOfInterest": "Products of Interest",
+    "submitApplication": "Submit Business Application",
+    "verifiedIn24h": "Your account will be verified within 24 hours",
+    "verificationPending": "Verification Pending",
+    "verificationSubmitted": "Your business account for {{name}} has been submitted for verification.",
+    "expectedApproval": "Expected approval time: within 24 hours",
+    "whatHappensNext": "What happens next:",
+    "teamReviews": "Our team reviews your application",
+    "confirmationVia": "You'll receive confirmation via phone/email",
+    "featuresUnlock": "Bulk pricing & business features unlock",
+    "goToDashboard": "Go to Business Dashboard"
+  },
+  "errors": {
+    "required": "बे फिल्ड दरकार",
+    "invalidPhone": "गोनां 10 अंकनि फन नम्बर होयो",
+    "invalidEmail": "गोनां ईमेल ठिकाना होयो",
+    "invalidPincode": "गोनां 6 अंकनि पिनकोड होयो",
+    "paymentFailed": "गला होनाय जाया. दानो दोहोरो हो.",
+    "outOfStock": "बे बिथां दानो स्टकयाव गैया",
+    "sessionExpired": "नोंनि सेसन सोंथि जाबाय. दानो लगइन हो.",
+    "genericError": "जों गोरोन्थि जाबाय. दानो दोहोरो हो."
+  },
+  "notifications": {
+    "orderPlaced": "नोंनि अर्डार #{{orderId}} मोनबाय!",
+    "orderConfirmed": "नोंनि अर्डार दोकान पक्का खालाम.",
+    "orderShipped": "नोंनि अर्डार डेलिभरि लागि थांनाय!",
+    "orderDelivered": "नोंनि अर्डार डेलिभर जाबाय. गाबोन!",
+    "orderCancelled": "नोंनि अर्डार खैफुन जाबाय."
+  },
+  "language": {
+    "selectLanguage": "रावनि बासिख",
+    "searchLanguage": "राव नागिर...",
+    "detected": "आन नोंनि राव {{language}} था सिनायबाय. होंनानै लानानैया?",
+    "yesSwitch": "ओं, होंनो",
+    "noKeep": "गैया, English दोन"
+  },
+  "faq": {
+    "title": "जौखांनो सोंनाय सोंग्रा",
+    "q1": "नों ओंखाम डेलिभरि खालामो?",
+    "a1": "आन आन्नि दोकान ते 15 कि.मी. भितरयाव गासै जायगायाव डेलिभरि खालामो.",
+    "q2": "नोंनि उत्पाद माबोरै गोदान?",
+    "a2": "गासै ना सान सान आन्नि दिलिं ते गोदान दोरो.",
+    "q3": "आं थोकयाव अर्डार हो हागा?",
+    "a3": "ओं! दोकान पेजयाव बल्क अर्डार मोड अन हो.",
+    "q4": "नोंनि रिफंड नीति मा?",
+    "a4": "आंनि गोदान मानदंड हगारा नुजानाय उत्पाद मोंना मोनलै, आन जाल्दि बोदोल खालामगौ एबा रिफंड खालामगौ.",
+    "helpTitle": "Help & FAQs",
+    "helpSubtitle": "Find answers to common questions about ordering, delivery, and more.",
+    "searchPlaceholder": "Search your question...",
+    "noResults": "No matching questions found.",
+    "noResultsHint": "Try a different search term or contact us below.",
+    "cantFind": "Can't find your answer?",
+    "supportHelp": "Our support team is happy to help.",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "catFreshness": "Freshness",
+    "catDelivery": "Delivery",
+    "catCleaning": "Cleaning",
+    "catPayments": "Payments",
+    "catBulkOrders": "Bulk Orders",
+    "catRefunds": "Refunds",
+    "q5": "Do you offer bulk/wholesale pricing?",
+    "a5": "Yes! We offer special bulk pricing tiers: 5 kg+ (8% off), 10 kg+ (15% off), and 25 kg+ (22% off). Register as a Business Customer for automatic bulk pricing.",
+    "q6": "What is your refund policy?",
+    "a6": "If you are not satisfied with the quality, contact us within 2 hours of delivery. We offer full refund or replacement for quality issues. Photos may be required for verification.",
+    "q7": "How fast is delivery?",
+    "a7": "We offer same-day delivery in 3 slots: Morning (7–10 AM), Afternoon (12–3 PM), and Evening (5–8 PM). Orders placed before 6 AM can be delivered in the morning slot.",
+    "q8": "Do you support business accounts?",
+    "a8": "Yes! Hotels, restaurants, messes, apartment complexes, and function halls can register for a Business Account. You get bulk pricing, recurring order templates, GST billing, and a dedicated account manager.",
+    "q9": "Are your fish really pond-grown?",
+    "a9": "Absolutely! All our fish — Rohu, Catla, Tilapia, Carp, Pangas — are grown in our own freshwater ponds. Every single fish is 100% pond-raised in our own freshwater farms. Our ponds are regularly tested for water quality.",
+    "q10": "Can I track my order in real-time?",
+    "a10": "Yes! Once your order is out for delivery, you can track the delivery partner's location on a live map. You will also see a 5-step order progress tracker showing exactly where your order is in the process."
+  },
+  "delivery": {
+    "pincodePlaceholder": "Enter pincode for delivery check",
+    "check": "Check",
+    "available": "✓ We deliver to {{area}}!",
+    "unavailable": "Not available in this area yet.",
+    "openNow": "Open Now · Closes at {{time}}",
+    "closed": "Closed · Opens {{time}}"
+  },
+  "trust": {
+    "farmFresh": "100% Farm Fresh",
+    "sameDay": "Same Day Delivery",
+    "fssai": "FSSAI Certified",
+    "pondGrown": "Pond-Grown Fish",
+    "noPreservatives": "No Preservatives"
+  },
+  "sections": {
+    "whatWeOffer": "What We Offer",
+    "shopByCategory": "Shop by Category",
+    "viewAll": "View All →",
+    "subCategories": "{{count}} sub-categories",
+    "topSelling": "Top Selling This Week",
+    "topSellingSubtitle": "Farm-fresh favourites, loved by our customers."
+  },
+  "footer": {
+    "description": "Farm-fresh pond fish, poultry, vegetables & fruits — harvested daily from our own farms and delivered to your door with care.",
+    "shop": "Shop",
+    "pondFish": "🐟 Pond-Fresh Fish",
+    "poultryMeat": "🍗 Poultry & Meat",
+    "freshVegetables": "🥬 Fresh Vegetables",
+    "freshFruits": "🍎 Fresh Fruits",
+    "bulkOrders": "📦 Bulk Orders",
+    "support": "Support",
+    "aboutFarm": "About Our Farm",
+    "storeDelivery": "Store & Delivery",
+    "faqs": "FAQs",
+    "contactUs": "Contact Us",
+    "customerReviews": "Customer Reviews",
+    "stayFresh": "Stay Fresh",
+    "newsletterText": "Subscribe for daily deals, seasonal alerts & farm updates.",
+    "emailPlaceholder": "Email Address",
+    "subscribed": "✓ Subscribed successfully!",
+    "copyright": "© {{year}} SSRJ Farms. Farm-Fresh Guaranteed. FSSAI {{license}}",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "refund": "Refund Policy"
+  },
+  "shop": {
+    "allProducts": "All Products",
+    "productsAvailable": "{{count}} products available",
+    "farmFreshDaily": "Farm-fresh, delivered daily",
+    "bulkPricingActive": "Bulk pricing active",
+    "bulkOrder": "Bulk Order",
+    "on": "ON",
+    "off": "OFF",
+    "bulkModeBanner": "Bulk Order Mode active — Showing bulk-eligible products with discounted per-kg pricing. Min order: 5kg per product.",
+    "all": "All",
+    "subCategories": "Sub-categories",
+    "allSubCategories": "All Sub-categories",
+    "searchPlaceholder": "Search by name (English or local)...",
+    "noProducts": "No products found",
+    "noProductsBulk": "No bulk-eligible products match your filters.",
+    "noProductsHint": "Try changing your search or filters.",
+    "freshToday": "Fresh Today",
+    "chilled": "Chilled",
+    "dried": "Dried",
+    "fresh": "Fresh",
+    "limitedStock": "Limited Stock",
+    "add": "Add",
+    "add5kg": "Add 5kg",
+    "perKgBulk": "per kg (bulk)",
+    "sortPopularity": "Popularity",
+    "sortPriceLow": "Price: Low to High",
+    "sortPriceHigh": "Price: High to Low",
+    "sortNewest": "New Arrivals",
+    "sortFreshness": "Freshness",
+    "bulkInfo": "Bulk Order Info",
+    "bulkMin5kg": "Minimum 5kg per product",
+    "bulkPriceDrops": "Price drops at 10kg & 25kg",
+    "bulkAdvance": "12h advance for fish/poultry",
+    "bulkFreeDelivery": "Free delivery on orders >25kg"
+  },
+  "about": {
+    "ourStory": "Our Story",
+    "titleFrom": "From Our",
+    "titleFarm": "Farm",
+    "titleToYour": "to Your",
+    "titleTable": "Table.",
+    "description": "SSRJ Farms was born from a simple belief: every family deserves access to genuinely fresh food. We own and operate our own fish ponds, poultry farms, and vegetable fields right here in Tamil Nadu. No middlemen. No cold-storage delays. Just honest, farm-fresh produce — harvested in the morning, delivered by evening.",
+    "family": "The SSRJ Farms Family",
+    "ourMission": "Our Mission",
+    "missionDesc": "To provide farm-fresh, chemical-free, and ethically raised food directly to homes, apartments, hotels and restaurants across Chennai. We empower local farmers while ensuring the highest standards of hygiene and freshness.",
+    "ourVision": "Our Vision",
+    "visionDesc": "To become South India's most trusted farm-to-table brand — where every customer knows exactly where their food comes from, how it was raised, and when it was harvested. Transparency, freshness, and community — that's SSRJ Farms.",
+    "whatMakesDifferent": "What Makes Us Different",
+    "pondGrownFish": "Pond-Grown Fish",
+    "pondGrownFishDesc": "Catla, Rohu, Tilapia — raised in our own clean freshwater ponds. 100% pond-grown.",
+    "freeRangePoultry": "Free-Range Poultry",
+    "freeRangePoultryDesc": "Country chicken, broiler & mutton from our farm — no hormones, no antibiotics.",
+    "farmFreshVeggies": "Farm-Fresh Veggies",
+    "farmFreshVeggiesDesc": "Hand-picked daily from our fields. Organic practices, zero cold-storage.",
+    "ownSupplyChain": "Own Supply Chain",
+    "ownSupplyChainDesc": "We control every step — from harvesting to delivery. No middlemen.",
+    "farmToYourDoor": "Farm → Your Door",
+    "harvestedFresh": "Harvested Fresh",
+    "harvestedFreshDesc": "Fish netted from ponds, vegetables picked, poultry processed — all before dawn.",
+    "icePacked": "Ice-Packed",
+    "icePackedDesc": "Immediately cleaned, ice-packed and sealed in hygienic insulated packaging.",
+    "dispatched": "Dispatched",
+    "dispatchedDesc": "Our own cold-chain fleet delivers across Chennai within a 15 km radius.",
+    "atYourDoor": "At Your Door",
+    "atYourDoorDesc": "Delivered fresh by evening. Same-day delivery for orders before 2 PM.",
+    "whoWeServe": "Who We Serve",
+    "apartmentResidents": "Apartment Residents",
+    "apartmentResidentsDesc": "Bulk family orders with doorstep delivery. Weekly/monthly subscriptions available.",
+    "functionHalls": "Function Halls",
+    "functionHallsDesc": "Large quantity orders for weddings, events & parties. Advance booking supported.",
+    "hotelsRestaurants": "Hotels & Restaurants",
+    "hotelsRestaurantsDesc": "Regular bulk supply with consistent quality. Business accounts & credit terms.",
+    "messesCanteens": "Messes & Canteens",
+    "messesCanteensDesc": "Daily/weekly recurring orders. Budget-friendly bulk pricing for institutions.",
+    "qualityCertification": "Quality Certification",
+    "fssaiCertified": "FSSAI Certified",
+    "hygieneAssured": "Hygiene Assured · No Preservatives · Farm-Fresh Guaranteed",
+    "readyToTaste": "Ready to taste the difference?",
+    "ctaDescription": "Order now and experience truly farm-fresh food. Bulk orders welcome for apartments, hotels, restaurants and event caterers.",
+    "shopNow": "Shop Now",
+    "bulkOrdersCta": "Bulk Orders"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We'd love to hear from you. Reach out through any channel below.",
+    "messageSent": "Message Sent!",
+    "respondWithin": "We'll respond within 24 hours.",
+    "fullName": "Full Name *",
+    "phone": "Phone *",
+    "emailField": "Email *",
+    "generalInquiry": "General Inquiry",
+    "orderIssue": "Order Issue",
+    "wholesaleInquiry": "Wholesale Inquiry",
+    "feedback": "Feedback",
+    "complaint": "Complaint",
+    "yourMessage": "Your message...",
+    "sendMessage": "Send Message",
+    "getInTouch": "Get in Touch",
+    "address": "Address",
+    "phoneLabel": "Phone",
+    "email": "Email",
+    "hours": "Hours",
+    "dailyHours": "Daily 7:00 AM — 9:00 PM",
+    "quickContact": "Quick Contact",
+    "callUs": "Call Us",
+    "whatsapp": "WhatsApp"
+  },
+  "blog": {
+    "title": "Farm Journal",
+    "subtitle": "Recipes, health tips, farm stories & seasonal updates.",
+    "searchPlaceholder": "Search articles...",
+    "all": "All",
+    "noArticles": "No articles found.",
+    "backToBlog": "Back to Blog",
+    "postNotFound": "Post Not Found",
+    "tagHealthTips": "Health Tips",
+    "tagFarmStory": "Farm Story",
+    "tagTransparency": "Transparency",
+    "tagBusiness": "Business",
+    "tagBulkOrders": "Bulk Orders",
+    "tagSeasonal": "Seasonal",
+    "readTime": "{{min}} min read",
+    "post1Title": "Why Pond-Grown Fish is Healthier Than You Think",
+    "post1Summary": "Discover the health benefits of freshwater pond-grown fish and why it should be a staple in your diet.",
+    "post2Title": "Farm-to-Table: How SSRJ Farms Works",
+    "post2Summary": "A behind-the-scenes look at how your food travels from our farm to your kitchen.",
+    "post3Title": "Bulk Ordering Guide for Hotels & Restaurants",
+    "post3Summary": "How restaurants, hotels, messes and function caterers can save big with SSRJ Farms bulk pricing.",
+    "post4Title": "Seasonal Eating: What is Fresh This Month",
+    "post4Summary": "Eat with the seasons — here is what is freshest and most nutritious at our farm right now."
+  },
+  "offers": {
+    "seasonalSpecials": "🌿 Seasonal Specials",
+    "availableCoupons": "🎟️ Available Coupons",
+    "copied": "✓ Copied",
+    "copy": "Copy",
+    "minOrder": "Min ₹{{amount}}",
+    "expires": "Expires {{date}}",
+    "referAndEarn": "🔗 Refer & Earn",
+    "referralDesc": "Share your referral code with friends. When they complete their first order, you both earn 100 loyalty points!",
+    "copyLink": "Copy Link",
+    "copiedLink": "✓ Copied!",
+    "loyaltyTiers": "Loyalty Tiers",
+    "points": "points",
+    "freshDeals": "Fresh Deals in Your Inbox",
+    "subscribeDesc": "Subscribe for exclusive offers, seasonal farm updates & daily deals.",
+    "emailPlaceholder": "Email Address",
+    "subscribed": "✓ Subscribed!",
+    "seasonal1Title": "Fresh Fish Season",
+    "seasonal1Desc": "Pond-fresh Catla, Rohu & Tilapia at farm-gate prices. Bulk discounts available.",
+    "seasonal1Discount": "Up to 22% OFF",
+    "seasonal2Title": "Mango Mania",
+    "seasonal2Desc": "Premium Alphonso & Banganapalli mangoes — straight from the orchards.",
+    "seasonal2Discount": "Starting ₹175/kg",
+    "seasonal3Title": "Poultry Week",
+    "seasonal3Desc": "Country chicken, broiler & eggs — antibiotic-free, farm-raised.",
+    "seasonal3Discount": "Flat 15% OFF",
+    "coupon1Desc": "20% off on your first order",
+    "coupon2Desc": "₹50 off on orders above ₹499",
+    "coupon3Desc": "₹100 off on bulk orders above ₹999",
+    "coupon4Desc": "15% off on farm-fresh items",
+    "tierSilver": "Silver",
+    "tierGold": "Gold",
+    "tierPlatinum": "Platinum",
+    "tierSilverPerks": "Free delivery on orders above ₹299, Birthday discount 10%",
+    "tierGoldPerks": "Free delivery on all orders, 15% birthday discount, Priority support, Early access to deals",
+    "tierPlatinumPerks": "Free delivery always, 20% birthday discount, Dedicated account manager, Exclusive product access, Monthly free item"
+  },
+  "profile": {
+    "loginRequired": "Login Required",
+    "loginToView": "Please sign in to view your profile.",
+    "signIn": "Sign In",
+    "wholesaleBuyer": "Wholesale Buyer",
+    "totalOrders": "Total Orders",
+    "wishlist": "Wishlist",
+    "loyaltyPoints": "Loyalty Points",
+    "addresses": "Addresses",
+    "orders": "Orders",
+    "loyalty": "Loyalty",
+    "settings": "Settings",
+    "orderHistory": "Order History",
+    "track": "Track",
+    "reorder": "Reorder",
+    "savedAddresses": "Saved Addresses",
+    "default": "Default",
+    "loyaltyProgram": "Loyalty Program",
+    "currentTier": "Current Tier",
+    "pointsBalance": "Points Balance",
+    "pointsToNext": "{{points}} points to {{tier}}",
+    "preferences": "Preferences",
+    "defaultCleaning": "Default Cleaning Preference",
+    "cleaned": "Cleaned",
+    "curryCut": "Curry-cut",
+    "filletOption": "Fillet",
+    "wholeOption": "Whole",
+    "preferredSlot": "Preferred Delivery Slot",
+    "morningSlot": "Morning (7-10 AM)",
+    "afternoonSlot": "Afternoon (12-3 PM)",
+    "eveningSlot": "Evening (5-8 PM)",
+    "savePreferences": "Save Preferences",
+    "add": "Add"
+  },
+  "reviews": {
+    "title": "Customer Reviews",
+    "avgReviews": "{{count}} reviews",
+    "writeReview": "Write a Review",
+    "selectProduct": "Select Product",
+    "writeYourReview": "Write your review...",
+    "photo": "Photo",
+    "submit": "Submit",
+    "showingStarReviews": "Showing {{star}}-star reviews",
+    "clearFilter": "Clear filter",
+    "verified": "✓ Verified",
+    "helpful": "helpful",
+    "on": "on"
+  },
+  "store": {
+    "title": "Our Store",
+    "storeHours": "Store Hours",
+    "today": "Today",
+    "pickupProcess": "Pickup Process",
+    "step1": "Place your order online & select \"Store Pickup\"",
+    "step2": "Receive confirmation with your Order ID",
+    "step3": "Visit our store during business hours",
+    "step4": "Show your Order ID at the counter & collect",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "dayMonday": "Monday",
+    "dayTuesday": "Tuesday",
+    "dayWednesday": "Wednesday",
+    "dayThursday": "Thursday",
+    "dayFriday": "Friday",
+    "daySaturday": "Saturday",
+    "daySunday": "Sunday"
+  },
+  "wholesale": {
+    "badge": "B2B Wholesale",
+    "title": "Bulk Pricing for",
+    "titleHighlight": "Your Business",
+    "subtitle": "Hotels, restaurants, apartments, function halls & canteens — get farm-fresh fish, poultry, vegetables & fruits at bulk rates.",
+    "registerBusiness": "Register Your Business",
+    "bulkPricingTiers": "Bulk Pricing Tiers",
+    "bestValue": "Best Value",
+    "discountLabel": "discount",
+    "minLabel": "Min: {{min}}",
+    "applicationReceived": "Application Received!",
+    "teamWillContact": "Our team will contact you within 24 hours.",
+    "businessName": "Business Name *",
+    "restaurant": "Restaurant",
+    "hotel": "Hotel",
+    "apartmentComplex": "Apartment Complex",
+    "functionHall": "Function Hall / Caterer",
+    "messCanteen": "Mess / Canteen",
+    "reseller": "Reseller",
+    "other": "Other",
+    "gstNumber": "GST Number",
+    "monthlyQuantity": "Monthly Quantity Needed (kg)",
+    "contactPerson": "Contact Person *",
+    "phone": "Phone *",
+    "email": "Email *",
+    "submitApplication": "Submit Application",
+    "b2bTestimonials": "What Our B2B Clients Say",
+    "accountManager": "Your Account Manager",
+    "accountManagerDesc": "Direct line for all wholesale inquiries",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "tier1Feature1": "Standard packaging",
+    "tier1Feature2": "Regular delivery slots",
+    "tier1Feature3": "Email support",
+    "tier2Feature1": "Bulk packaging",
+    "tier2Feature2": "Priority delivery",
+    "tier2Feature3": "Phone support",
+    "tier2Feature4": "Weekly invoicing",
+    "tier3Feature1": "Custom packaging",
+    "tier3Feature2": "Dedicated time slots",
+    "tier3Feature3": "Account manager",
+    "tier3Feature4": "Monthly credit",
+    "tier3Feature5": "Custom cuts available",
+    "testimonial1Quote": "SSRJ Farms has been our sole supplier for fish, chicken and vegetables for over a year. The consistency in freshness and quality is unmatched. Our guests can taste the difference.",
+    "testimonial1Name": "Grand Palace Hotel",
+    "testimonial2Quote": "We serve 500+ meals daily and SSRJ Farms delivers without fail every morning. Fresh pond fish, tender chicken, and crisp vegetables — exactly what we need.",
+    "testimonial2Name": "Annapurna Mess Chain",
+    "testimonial3Quote": "Our apartment complex bulk-orders weekly from SSRJ Farms. Great prices, zero hassle, and the delivery tracking feature gives us full visibility.",
+    "testimonial3Name": "Sunrise Apartments (200+ families)"
+  },
+  "templates": {
+    "loginRequired": "Login Required",
+    "loginDesc": "Please login with a business account to manage templates.",
+    "login": "Login",
+    "back": "Back",
+    "title": "My Order Templates",
+    "savedTemplates": "{{count}} saved templates",
+    "newTemplate": "New Template",
+    "noTemplates": "No templates saved",
+    "noTemplatesDesc": "Create a bulk order and save it as a template for quick reordering. Perfect for recurring orders!",
+    "placeBulkOrder": "Place a Bulk Order",
+    "reorderNow": "Reorder Now",
+    "created": "Created",
+    "lastUsed": "Last used",
+    "estTotal": "Est. Total",
+    "scheduleRecurring": "Schedule Recurring Order",
+    "weekly": "Weekly",
+    "biWeekly": "Bi-weekly",
+    "monthly": "Monthly",
+    "remove": "Remove"
+  },
+  "products": {
+    "fish-001": {
+      "name": "Rohu Fish",
+      "localName": "Rohu",
+      "desc": "Freshly harvested rohu from our own ponds. Firm white flesh with mild, sweet flavor."
+    },
+    "fish-002": {
+      "name": "Catla Fish",
+      "localName": "Catla",
+      "desc": "Premium catla from our ponds. Rich, oily flesh perfect for Bengali-style curry."
+    },
+    "fish-003": {
+      "name": "Tilapia",
+      "localName": "Tilapia",
+      "desc": "Mild, versatile pond-grown tilapia. Great for fry, grill, or curry."
+    },
+    "fish-004": {
+      "name": "Grass Carp",
+      "localName": "Grass Carp",
+      "desc": "Farm-raised grass carp. Mild taste, few bones, great for beginners."
+    },
+    "fish-005": {
+      "name": "Silver Carp",
+      "localName": "Silver Carp",
+      "desc": "Light, tender silver carp from our ponds. Great for fry and curry."
+    },
+    "fish-006": {
+      "name": "Mrigal Fish",
+      "localName": "Mrigal",
+      "desc": "Traditional pond-grown mrigal. Delicate flavour, soft white flesh."
+    },
+    "fish-007": {
+      "name": "Pangasius",
+      "localName": "Pangasius",
+      "desc": "Boneless-friendly pangasius. Mild, clean taste — ideal for kids and quick meals."
+    },
+    "fish-008": {
+      "name": "Country Catfish",
+      "localName": "Nattu Keluthi",
+      "desc": "Wild-flavour country catfish. Prized in South Indian cooking for its rich taste."
+    },
+    "fish-009": {
+      "name": "Walking Catfish",
+      "localName": "Walking Catfish",
+      "desc": "Protein-rich walking catfish. Bold flavour, firm flesh."
+    },
+    "fish-010": {
+      "name": "Common Carp",
+      "localName": "Common Carp",
+      "desc": "Versatile common carp from freshwater ponds. Great for curry and fry."
+    },
+    "fish-011": {
+      "name": "Murrel (Snakehead)",
+      "localName": "Viraal",
+      "desc": "Premium murrel snakehead. Considered medicinal, rich in protein."
+    },
+    "fish-012": {
+      "name": "Pearl Spot",
+      "localName": "Karimeen",
+      "desc": "Kerala's prized pearl spot. Delicate, sweet flesh — a true delicacy."
+    },
+    "fish-013": {
+      "name": "Dried Prawns",
+      "localName": "Dried Prawns",
+      "desc": "Sun-dried prawns. Intense umami flavour for chutneys, rice and curries."
+    },
+    "fish-014": {
+      "name": "Dry Fish (Nethili)",
+      "localName": "Nethili Karuvadu",
+      "desc": "Traditional sun-dried anchovy. A staple in South Indian households."
+    },
+    "fish-015": {
+      "name": "Fish Eggs (Roe)",
+      "localName": "Meen Muttai",
+      "desc": "Fresh fish roe from our ponds. Rich in omega-3 and protein."
+    },
+    "plt-001": {
+      "name": "Broiler Chicken – Whole",
+      "localName": "Broiler Kozhi",
+      "desc": "Farm-raised broiler chicken. Soft, tender meat — perfect for everyday cooking."
+    },
+    "plt-002": {
+      "name": "Chicken Breast (Boneless)",
+      "localName": "Chicken Breast",
+      "desc": "Lean, boneless chicken breast. High protein, low fat — ideal for grilling."
+    },
+    "plt-003": {
+      "name": "Chicken Drumstick",
+      "localName": "Chicken Drumstick",
+      "desc": "Juicy chicken drumsticks. Great for tandoori, curry, or fry."
+    },
+    "plt-004": {
+      "name": "Chicken Wings",
+      "localName": "Chicken Wings",
+      "desc": "Crispy-ready chicken wings. Perfect for frying, grilling or baking."
+    },
+    "plt-005": {
+      "name": "Chicken Liver & Gizzard",
+      "localName": "Chicken Liver",
+      "desc": "Nutrient-rich chicken liver and gizzard. Traditional delicacy."
+    },
+    "plt-006": {
+      "name": "Country Chicken – Whole",
+      "localName": "Nattu Kozhi",
+      "desc": "Free-range country chicken. Rich, gamey flavour — authentic taste."
+    },
+    "plt-007": {
+      "name": "Country Chicken – Curry Cut",
+      "localName": "Nattu Kozhi Curry Cut",
+      "desc": "Country chicken pre-cut for curry. Convenient and flavourful."
+    },
+    "plt-008": {
+      "name": "Goat Meat (Mutton)",
+      "localName": "Aattu Kari",
+      "desc": "Fresh goat meat. Tender, rich flavour — perfect for biryani and curry."
+    },
+    "plt-009": {
+      "name": "Goat Ribs",
+      "localName": "Aattu Potta Elumbu",
+      "desc": "Meaty goat ribs. Slow-cook or grill for melt-in-mouth texture."
+    },
+    "plt-010": {
+      "name": "Goat Liver",
+      "localName": "Aattu Eeral",
+      "desc": "Fresh goat liver. Iron-rich, packed with nutrients."
+    },
+    "plt-011": {
+      "name": "Quail – Whole",
+      "localName": "Kaadai",
+      "desc": "Farm-raised quail. Small, flavourful bird — a sought-after delicacy."
+    },
+    "plt-012": {
+      "name": "Duck – Whole",
+      "localName": "Vaathu",
+      "desc": "Farm-raised whole duck. Rich, dark meat with distinctive flavour."
+    },
+    "plt-013": {
+      "name": "Farm Eggs (Broiler)",
+      "localName": "Muttai",
+      "desc": "Fresh farm eggs from our poultry. Daily collection, always fresh."
+    },
+    "plt-014": {
+      "name": "Country Eggs (Nattu)",
+      "localName": "Nattu Muttai",
+      "desc": "Free-range country eggs. Rich yolk, superior nutrition."
+    },
+    "plt-015": {
+      "name": "Quail Eggs",
+      "localName": "Kaadai Muttai",
+      "desc": "Tiny, nutrient-dense quail eggs. Popular in South Indian cuisine."
+    },
+    "plt-016": {
+      "name": "Boneless Keema (Minced)",
+      "localName": "Keema",
+      "desc": "Fresh minced goat meat. Ready for kofta, keema curry, or parathas."
+    },
+    "plt-017": {
+      "name": "Brain (Goat)",
+      "localName": "Aattu Moolai",
+      "desc": "Fresh goat brain. Prized delicacy, rich and creamy."
+    },
+    "plt-018": {
+      "name": "Chicken Keema",
+      "localName": "Chicken Keema",
+      "desc": "Minced chicken. Versatile for cutlets, rolls, and keema curry."
+    },
+    "veg-001": {
+      "name": "Spinach (Palak)",
+      "localName": "Keerai",
+      "desc": "Farm-fresh spinach. Iron-rich, perfect for dal and sabzi."
+    },
+    "veg-002": {
+      "name": "Amaranth Greens",
+      "localName": "Mulai Keerai",
+      "desc": "Tender amaranth greens. Packed with calcium and vitamins."
+    },
+    "veg-003": {
+      "name": "Moringa Leaves",
+      "localName": "Murungai Keerai",
+      "desc": "Nutrient-dense moringa leaves. A superfood from our farm."
+    },
+    "veg-004": {
+      "name": "Carrot",
+      "localName": "Carrot",
+      "desc": "Crunchy farm-fresh carrots. Sweet and nutritious."
+    },
+    "veg-005": {
+      "name": "Beetroot",
+      "localName": "Beetroot",
+      "desc": "Deep-red beetroot. Earthy sweetness, great for juices and salads."
+    },
+    "veg-006": {
+      "name": "Radish (White)",
+      "localName": "Mullangi",
+      "desc": "Crisp white radish. Adds crunch to sambhar and salads."
+    },
+    "veg-007": {
+      "name": "Potato",
+      "localName": "Urulai Kilangu",
+      "desc": "Farm-fresh potatoes. Versatile staple for every kitchen."
+    },
+    "veg-008": {
+      "name": "Sweet Potato",
+      "localName": "Sakkarai Valli Kilangu",
+      "desc": "Naturally sweet, fiber-rich sweet potato."
+    },
+    "veg-009": {
+      "name": "Bottle Gourd",
+      "localName": "Sorakkai",
+      "desc": "Tender bottle gourd. Light, hydrating — perfect for kootu and kuzhambu."
+    },
+    "veg-010": {
+      "name": "Bitter Gourd",
+      "localName": "Pavakkai",
+      "desc": "Fresh bitter gourd. Great for health-conscious cooking."
+    },
+    "veg-011": {
+      "name": "Ridge Gourd",
+      "localName": "Peerkangai",
+      "desc": "Tender ridge gourd. Mild flavour, great for stir-fries."
+    },
+    "veg-012": {
+      "name": "Snake Gourd",
+      "localName": "Pudalangai",
+      "desc": "Long, tender snake gourd. A South Indian favourite."
+    },
+    "veg-013": {
+      "name": "Ash Gourd",
+      "localName": "Poosanikai",
+      "desc": "Mild ash gourd. Used in kootu, halwa, and Ayurvedic cooking."
+    },
+    "veg-014": {
+      "name": "French Beans",
+      "localName": "Beans",
+      "desc": "Crispy fresh french beans. Farm-picked, perfect for poriyal."
+    },
+    "veg-015": {
+      "name": "Cluster Beans",
+      "localName": "Kothavarangai",
+      "desc": "Fresh cluster beans. Great for stir-fry and rice preparations."
+    },
+    "veg-016": {
+      "name": "Drumstick",
+      "localName": "Murungakkai",
+      "desc": "Fresh drumsticks from our farm. Essential for sambhar."
+    },
+    "veg-017": {
+      "name": "Broad Beans (Avarakkai)",
+      "localName": "Avarakkai",
+      "desc": "Fresh broad beans. A beloved ingredient in Tamil cuisine."
+    },
+    "veg-018": {
+      "name": "Tomato",
+      "localName": "Thakkali",
+      "desc": "Ripe, juicy tomatoes. Farm-fresh, no cold storage."
+    },
+    "veg-019": {
+      "name": "Brinjal (Eggplant)",
+      "localName": "Kathirikai",
+      "desc": "Glossy, fresh brinjal. Perfect for bharta, curry, and fry."
+    },
+    "veg-020": {
+      "name": "Green Chilli",
+      "localName": "Pachai Milagai",
+      "desc": "Spicy green chillies. Adds kick to any dish."
+    },
+    "veg-021": {
+      "name": "Lady's Finger (Okra)",
+      "localName": "Vendakkai",
+      "desc": "Tender okra. Farm-fresh, perfect for fry and curry."
+    },
+    "veg-022": {
+      "name": "Onion",
+      "localName": "Vengayam",
+      "desc": "Essential cooking onions. Fresh, firm, no cold storage."
+    },
+    "veg-023": {
+      "name": "Garlic",
+      "localName": "Poondu",
+      "desc": "Fresh garlic bulbs. Aromatic, essential for flavour."
+    },
+    "veg-024": {
+      "name": "Ginger",
+      "localName": "Inji",
+      "desc": "Fresh ginger root. Pungent and aromatic."
+    },
+    "veg-025": {
+      "name": "Curry Leaves",
+      "localName": "Kariveppilai",
+      "desc": "Aromatic curry leaves. Freshly picked, fragrant."
+    },
+    "veg-026": {
+      "name": "Raw Banana",
+      "localName": "Vaazhaikai",
+      "desc": "Green raw banana. Starchy and versatile for chips and curry."
+    },
+    "veg-027": {
+      "name": "Banana Flower",
+      "localName": "Vaazhaipoo",
+      "desc": "Fresh banana flower. Rich in fiber, great for vazhaipoo vadai."
+    },
+    "veg-028": {
+      "name": "Banana Stem",
+      "localName": "Vaazhai Thandu",
+      "desc": "Fresh banana stem. Fiber-rich, great for kootu."
+    },
+    "veg-029": {
+      "name": "Elephant Yam",
+      "localName": "Senai Kilangu",
+      "desc": "Starchy elephant yam. Excellent for roast and curry."
+    },
+    "veg-030": {
+      "name": "Tapioca (Cassava)",
+      "localName": "Maravalli Kilangu",
+      "desc": "Fresh tapioca root. A Kerala-Tamil Nadu favourite."
+    },
+    "frt-001": {
+      "name": "Banana (Poovan)",
+      "localName": "Poovan Vaazhaipazham",
+      "desc": "Sweet, fragrant poovan banana. Farm-ripened, daily harvest."
+    },
+    "frt-002": {
+      "name": "Banana (Robusta)",
+      "localName": "Robusta Vaazhaipazham",
+      "desc": "Large, creamy robusta banana. Great for smoothies and eating."
+    },
+    "frt-003": {
+      "name": "Papaya",
+      "localName": "Pappali",
+      "desc": "Farm-fresh ripe papaya. Sweet, juicy, rich in enzymes."
+    },
+    "frt-004": {
+      "name": "Guava",
+      "localName": "Koyyapazham",
+      "desc": "Crunchy, fragrant guava. Vitamin C powerhouse."
+    },
+    "frt-005": {
+      "name": "Watermelon",
+      "localName": "Thannir Pazham",
+      "desc": "Juicy, sweet watermelon. Refreshing and hydrating."
+    },
+    "frt-006": {
+      "name": "Muskmelon",
+      "localName": "Mulam Pazham",
+      "desc": "Sweet muskmelon. Farm-fresh, perfect for summer."
+    },
+    "frt-007": {
+      "name": "Pomegranate",
+      "localName": "Mathulai",
+      "desc": "Ruby-red pomegranate. Antioxidant-rich superfruit."
+    },
+    "frt-008": {
+      "name": "Sapota (Chikoo)",
+      "localName": "Sapota",
+      "desc": "Sweet, caramel-flavoured sapota. Melt-in-mouth goodness."
+    },
+    "frt-009": {
+      "name": "Alphonso Mango",
+      "localName": "Alphonso Mango",
+      "desc": "King of mangoes. Premium Alphonso — golden, aromatic, heavenly."
+    },
+    "frt-010": {
+      "name": "Banganapalli Mango",
+      "localName": "Banganapalli",
+      "desc": "Popular Andhra mango. Sweet, fiberless, great for eating and juice."
+    },
+    "frt-011": {
+      "name": "Sweet Lime (Mosambi)",
+      "localName": "Sathukudi",
+      "desc": "Refreshing sweet lime. Mild, sweet citrus — great for juice."
+    },
+    "frt-012": {
+      "name": "Orange",
+      "localName": "Orange",
+      "desc": "Juicy, tangy oranges. Rich in Vitamin C."
+    },
+    "frt-013": {
+      "name": "Lemon",
+      "localName": "Elumichai",
+      "desc": "Fresh, tart lemons. Essential for every Indian kitchen."
+    },
+    "frt-014": {
+      "name": "Dragon Fruit",
+      "localName": "Dragon Fruit",
+      "desc": "Exotic dragon fruit. Vibrant, mildly sweet superfruit."
+    },
+    "frt-015": {
+      "name": "Avocado",
+      "localName": "Avocado",
+      "desc": "Creamy, nutrient-dense avocado. Healthy fats galore."
+    },
+    "plt-019": {
+      "name": "कोझी कुडल",
+      "desc": "Chicken Intestine — farm fresh from SSRJ Farms."
+    },
+    "veg-031": {
+      "name": "ग्वार फली",
+      "desc": "Cluster Beans (Guar) — farm fresh from SSRJ Farms."
+    },
+    "veg-032": {
+      "name": "सेम फली",
+      "desc": "Broad Beans (Flat Beans) — farm fresh from SSRJ Farms."
+    },
+    "veg-033": {
+      "name": "हरी मटर",
+      "desc": "Fresh Green Peas — farm fresh from SSRJ Farms."
+    },
+    "veg-034": {
+      "name": "लाल मिर्च (ताज़ी)",
+      "desc": "Red Chilli (Fresh) — farm fresh from SSRJ Farms."
+    },
+    "veg-035": {
+      "name": "लहसुन",
+      "desc": "Garlic — farm fresh from SSRJ Farms."
+    },
+    "veg-036": {
+      "name": "छोटा प्याज़",
+      "desc": "Shallots (Sambar Onion) — farm fresh from SSRJ Farms."
+    },
+    "veg-037": {
+      "name": "कच्चा केला",
+      "desc": "Raw Banana (Green) — farm fresh from SSRJ Farms."
+    },
+    "veg-038": {
+      "name": "कच्चा कटहल",
+      "desc": "Raw Jackfruit — farm fresh from SSRJ Farms."
+    },
+    "veg-039": {
+      "name": "अरबी",
+      "desc": "Colocasia (Arbi) — farm fresh from SSRJ Farms."
+    },
+    "veg-040": {
+      "name": "ताज़ा भुट्टा",
+      "desc": "Fresh Corn on the Cob — farm fresh from SSRJ Farms."
+    },
+    "veg-041": {
+      "name": "नारियल पानी",
+      "desc": "Tender Coconut — farm fresh from SSRJ Farms."
+    },
+    "frt-016": {
+      "name": "जामुन",
+      "desc": "Jamun (Java Plum) — farm fresh from SSRJ Farms."
+    },
+    "frt-017": {
+      "name": "शहतूत",
+      "desc": "Mulberry — farm fresh from SSRJ Farms."
+    },
+    "frt-018": {
+      "name": "नींबू (छोटा)",
+      "desc": "Lime — farm fresh from SSRJ Farms."
+    },
+    "frt-019": {
+      "name": "मौसम्बी",
+      "desc": "Sweet Lime (Mosambi) — farm fresh from SSRJ Farms."
+    },
+    "frt-020": {
+      "name": "चकोतरा",
+      "desc": "Grapefruit — farm fresh from SSRJ Farms."
+    },
+    "frt-021": {
+      "name": "कीवी",
+      "desc": "Kiwi — farm fresh from SSRJ Farms."
+    },
+    "frt-022": {
+      "name": "एवोकाडो",
+      "desc": "Avocado — farm fresh from SSRJ Farms."
+    },
+    "frt-023": {
+      "name": "अनानास",
+      "desc": "Pineapple — farm fresh from SSRJ Farms."
+    },
+    "frt-024": {
+      "name": "स्ट्रॉबेरी",
+      "desc": "Strawberry — farm fresh from SSRJ Farms."
+    },
+    "frt-025": {
+      "name": "ब्लूबेरी",
+      "desc": "Blueberry — farm fresh from SSRJ Farms."
+    }
+  },
+  "categoryNames": {
+    "fish": "Fish",
+    "poultry": "Poultry & Meat",
+    "vegetables": "Vegetables",
+    "fruits": "Fruits"
+  },
+  "subCategoryNames": {
+    "freshwater": "Freshwater Fish",
+    "catfish": "Catfish",
+    "carp": "Carp Varieties",
+    "dried-fish": "Dried Fish",
+    "fish-eggs": "Fish Eggs",
+    "broiler": "Broiler Chicken",
+    "country-chicken": "Country Chicken",
+    "mutton": "Mutton / Goat",
+    "other-poultry": "Quail, Duck & More",
+    "eggs": "Eggs",
+    "variety-meat": "Variety Meats",
+    "leafy": "Leafy Greens",
+    "root": "Root Vegetables",
+    "gourd": "Gourds & Squash",
+    "beans": "Beans & Pods",
+    "nightshade": "Nightshades",
+    "allium": "Aromatics",
+    "seasonal-veg": "Seasonal & Regional",
+    "everyday": "Everyday Fruits",
+    "seasonal-fruit": "Seasonal Fruits",
+    "citrus": "Citrus",
+    "exotic-fruit": "Exotic & Premium"
+  },
+  "cleaningOptions": {
+    "Whole": "Whole",
+    "Cleaned": "Cleaned",
+    "Curry-cut": "Curry-cut",
+    "Boneless": "Boneless",
+    "Fillet": "Fillet",
+    "Half": "Half",
+    "Quarter": "Quarter",
+    "Skinned": "Skinned",
+    "De-veined": "De-veined",
+    "Full Piece": "Full Piece",
+    "Pieces": "Pieces",
+    "Legs Only": "Legs Only",
+    "Breast Piece": "Breast Piece",
+    "Biryani Cut": "Biryani Cut",
+    "Minced": "Minced",
+    "Without Skin": "Without Skin",
+    "With Bone": "With Bone",
+    "Bone-in Pieces": "Bone-in Pieces",
+    "Sliced": "Sliced"
+  }
+}

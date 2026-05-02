@@ -46,7 +46,7 @@ export default function AdminPage() {
         <div className="flex gap-1 p-1 bg-white/5 rounded-xl mb-8 overflow-x-auto no-scrollbar">
           {tabs.map(tab => (
             <button key={tab.id} onClick={() => setActiveTab(tab.id)}
-              className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium transition-all whitespace-nowrap ${activeTab === tab.id ? 'bg-cyan-400/15 text-cyan-400' : 'text-white/50 hover:text-white/70'}`}>
+              className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium transition-all whitespace-nowrap ${activeTab === tab.id ? 'bg-green-400/15 text-green-400' : 'text-white/50 hover:text-white/70'}`}>
               {tab.icon} {tab.label}
             </button>
           ))}
@@ -59,12 +59,12 @@ export default function AdminPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
               {[
                 { label: "Today's Revenue", value: `₹${totalRevenue.toLocaleString()}`, icon: <DollarSign size={20} />, trend: '+12%', color: 'text-green-400' },
-                { label: 'Active Orders', value: todayOrders, icon: <Package size={20} />, trend: `${todayOrders} pending`, color: 'text-cyan-400' },
+                { label: 'Active Orders', value: todayOrders, icon: <Package size={20} />, trend: `${todayOrders} pending`, color: 'text-green-400' },
                 { label: 'Total Products', value: products.length, icon: <ShoppingBag size={20} />, trend: 'In catalog', color: 'text-white/40' },
                 { label: 'Pending Reviews', value: pendingReviews.length, icon: <Star size={20} />, trend: 'Needs action', color: 'text-amber-400' },
               ].map((stat, i) => (
                 <div key={i} className="glass-card p-5">
-                  <div className="text-cyan-400 mb-3">{stat.icon}</div>
+                  <div className="text-green-400 mb-3">{stat.icon}</div>
                   <p className="text-2xl font-bold text-white">{stat.value}</p>
                   <p className="text-white/40 text-xs mt-1">{stat.label}</p>
                   <p className={`text-xs mt-1 ${stat.color}`}>{stat.trend}</p>
@@ -90,7 +90,7 @@ export default function AdminPage() {
                   <tbody>
                     {sampleOrders.map(order => (
                       <tr key={order.id} className="border-b border-white/5">
-                        <td className="py-3 pr-4 text-cyan-400 font-mono text-xs">{order.id}</td>
+                        <td className="py-3 pr-4 text-green-400 font-mono text-xs">{order.id}</td>
                         <td className="py-3 pr-4 text-white/70">{order.customerName}</td>
                         <td className="py-3 pr-4 text-white/50">{order.items.length} items</td>
                         <td className="py-3 pr-4 text-white font-semibold">₹{order.totalAmount}</td>
@@ -102,7 +102,7 @@ export default function AdminPage() {
                           }`}>{order.status.replace(/-/g, ' ')}</span>
                         </td>
                         <td className="py-3">
-                          <button className="text-white/30 hover:text-cyan-400 transition-colors"><Eye size={14} /></button>
+                          <button className="text-white/30 hover:text-green-400 transition-colors"><Eye size={14} /></button>
                         </td>
                       </tr>
                     ))}
@@ -120,7 +120,7 @@ export default function AdminPage() {
                 { label: 'Export Report', icon: <Download size={18} /> },
               ].map((action, i) => (
                 <button key={i} className="glass-card-hover p-4 flex items-center gap-3 text-left">
-                  <span className="text-cyan-400">{action.icon}</span>
+                  <span className="text-green-400">{action.icon}</span>
                   <span className="text-white/70 text-sm">{action.label}</span>
                 </button>
               ))}
@@ -143,7 +143,7 @@ export default function AdminPage() {
                 <div key={order.id} className="glass-card p-4 flex items-center justify-between">
                   <div className="flex items-center gap-4">
                     <div>
-                      <p className="text-cyan-400 font-mono text-sm">{order.id}</p>
+                      <p className="text-green-400 font-mono text-sm">{order.id}</p>
                       <p className="text-white/40 text-xs">{order.createdAt}</p>
                     </div>
                     <div className="hidden md:block">
@@ -190,7 +190,7 @@ export default function AdminPage() {
                     <tr key={p.id} className="border-b border-white/5">
                       <td className="py-3 pr-4"><div className="w-10 h-10 rounded-lg overflow-hidden"><img src={p.images[0]?.url} alt="" className="w-full h-full object-cover" /></div></td>
                       <td className="py-3 pr-4"><p className="text-white/80">{p.englishName}</p><p className="text-white/30 text-xs">{p.localName}</p></td>
-                      <td className="py-3 pr-4 text-white font-semibold">₹{p.pricePerKg}</td>
+                      <td className="py-3 pr-4 text-white font-semibold">₹{p.weights?.[0]?.price || 'N/A'}</td>
                       <td className="py-3 pr-4">
                         <span className={`stock-badge ${p.stockStatus === 'in-stock' ? 'in-stock' : p.stockStatus === 'limited' ? 'limited' : 'out-of-stock'}`}>
                           <span className={`stock-dot ${p.stockStatus === 'in-stock' ? 'in-stock' : p.stockStatus === 'limited' ? 'limited' : 'out-of-stock'}`} />
@@ -199,7 +199,7 @@ export default function AdminPage() {
                       </td>
                       <td className="py-3 pr-4 text-white/50 capitalize">{p.categoryId}</td>
                       <td className="py-3 flex gap-2">
-                        <button className="text-white/30 hover:text-cyan-400"><Edit2 size={14} /></button>
+                        <button className="text-white/30 hover:text-green-400"><Edit2 size={14} /></button>
                         <button className="text-white/30 hover:text-red-400"><Trash2 size={14} /></button>
                       </td>
                     </tr>
@@ -222,7 +222,7 @@ export default function AdminPage() {
               ].map((cust, i) => (
                 <div key={i} className="glass-card p-4 flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-cyan-400/15 text-cyan-400 font-bold flex items-center justify-center">{cust.name[0]}</div>
+                    <div className="w-10 h-10 rounded-full bg-green-400/15 text-green-400 font-bold flex items-center justify-center">{cust.name[0]}</div>
                     <div>
                       <p className="text-white/80 text-sm font-semibold">{cust.name}</p>
                       <p className="text-white/40 text-xs">{cust.email}</p>
@@ -259,7 +259,7 @@ export default function AdminPage() {
                         <button className="w-7 h-7 rounded-lg bg-red-500/10 text-red-400 flex items-center justify-center hover:bg-red-500/20"><XCircle size={14} /></button>
                       </div>
                     </div>
-                    {product && <p className="text-cyan-400 text-xs mb-1">on {product.englishName}</p>}
+                    {product && <p className="text-green-400 text-xs mb-1">on {product.englishName}</p>}
                     <p className="text-white/60 text-sm">{review.reviewText}</p>
                   </div>
                 );
